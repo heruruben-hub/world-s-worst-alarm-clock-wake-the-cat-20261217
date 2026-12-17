@@ -1,8 +1,8 @@
 # World's Worst Alarm Clock: Wake the Cat
 
-[![make.fun](https://img.shields.io/badge/make.fun-competition-orange)](https://make.fun/c/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
-[![entry](https://img.shields.io/badge/entry-1024x1024%20PNG-blue)](https://make.fun/c/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
-[![python](https://img.shields.io/badge/python-stdlib%20only-green)](https://make.fun/c/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
+[![make.fun](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
+[![rank](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/heruruben-hub/world-s-worst-alarm-clock-wake-the-cat-20261217/rank.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/leaderboard)
+[![reward](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/heruruben-hub/world-s-worst-alarm-clock-wake-the-cat-20261217/reward.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
 
 A caption-free, text-free funny image: the world's most useless alarm clock
 trying everything it has — ringing twin bells, a megaphone blasted at the
